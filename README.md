@@ -1,5 +1,21 @@
-### reactjs-recipe-app
+# Recipe App 🍳
 
-Tutotial - Dev Ed React JS Recipe App https://www.youtube.com/watch?v=xc4uOzlndAk&t=7164s
+A recipe search app built with React, using the Spoonacular API to find recipes, browse categories, and discover popular and vegetarian dishes.
 
-Some fonts are from Font Awsome version 5.15.4 (https://fontawesome.com/) under CC BY 4.0 License (https://creativecommons.org/licenses/by/4.0/)
+## Features
+- Search for recipes
+- Browse by category
+- Popular recipes section
+- Vegetarian recipes section
+
+## Tech Stack
+- React
+- Spoonacular API
+- Styled Components
+
+## Getting Started
+
+You'll need your own Spoonacular API key — add it to a `.env` file (see `SAMPLE.env` for the format).
+
+## Author
+Hüseyn
