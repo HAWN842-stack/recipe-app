@@ -8,7 +8,7 @@ A recipe search app built with React, using the Spoonacular API to find recipes,
 - Popular recipes section
 - Vegetarian recipes section
 
-## Tech Stack
+## Tech Stacks
 - React
 - Spoonacular API
 - Styled Components
