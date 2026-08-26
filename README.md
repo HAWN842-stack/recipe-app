@@ -3,7 +3,7 @@
 A recipe search app built with React, using the Spoonacular API to find recipes, browse categories, and discover popular and vegetarian dishes.
 
 ## Features
-- Search for recipes
+- Search for recip
 - Browse by category
 - Popular recipes section
 - Vegetarian recipes section
