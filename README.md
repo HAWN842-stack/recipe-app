@@ -1,4 +1,4 @@
-bn# Recipe  App 🍳
+bn# Recipe  App 🍳bj
 
 A recipe search app built with React, using the Spoonacular API to find recipes, browse categories, and discover popular and vegetarian dishes.
 
