@@ -13,7 +13,7 @@ A recipe search app built with React, using the Spoonacular API to find recipes,
 - Spoonacular API
 - Styled Component
 
-## Getting Started
+## Getting Started yes
 
 You'll need your own Spoonacular API key — add it to a `.env` file (see `SAMPLE.env` for the format).
 
