@@ -10,7 +10,7 @@ A recipe search app built with React, using the Spoonacular API to find recipes,
 
 ## Tech Stacks
 - React
-- Spoonacular API
+- Spoonacular API 
 - Styled Component
 
 ## Getting Started yes
